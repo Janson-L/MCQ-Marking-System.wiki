@@ -19,10 +19,16 @@
 **Project Management Life-Cycle**
 
 **Simple Work Breakdown Structure**
-![](https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/WBSNew.jpg)
+<p align="center">
+	<img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/WBSNew.jpg" alt="WBS"/>
+</p>
+<br  />
 
 **Responsibility Assignment Matrices (RAM)** 
-![](https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png)
+<p align="center">
+	<img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png" alt="RAM"/>
+</p>
+<br  />
 
 
 # **Section C: Implementing the Project Plan**
@@ -68,11 +74,14 @@
 
 # **Section D: Executing the Project**
 ## Project Design and Coding
-![Flowchart](images/flowchart.png)
-
-<br  />
 <p align="center">
-	<img src="images/code.png" alt="Code" 
+	<img src="https://user-images.githubusercontent.com/58871500/106289398-3471a400-6284-11eb-9e94-160edd3e935f.png" alt="Flowchart" 
+       width="60%" height="55%"/>
+</p>
+<br  />
+
+<p align="center">
+	<img src="https://user-images.githubusercontent.com/58871500/106289414-389dc180-6284-11eb-9c5b-d7a808008fee.png" alt="Code" 
        width="60%" height="55%"/>
 </p>
 
@@ -81,7 +90,7 @@
 
 ## Project Result
 <p align="center">
-	<img src="images/UI.png" alt="Project Result" 
+	<img src="https://user-images.githubusercontent.com/58871500/106289424-3cc9df00-6284-11eb-8ee8-897e03df853c.png" alt="Project Result" 
        width="60%" height="55%"/>
 </p>
 
@@ -110,9 +119,9 @@
 	
 **3.1 PROJECT OBJECTIVES**<br  />
 The objectives of the MCQ Marking System which is developed by MCQ international Sdn. Bhd. is to:<br  /><br  />
-	a. To save time and reduce the costs of educator for OMR grading.<br  />
-	b. To reduce energy consumption of the educator for OMR grading.<br  />
-	c. To upgrade the existing grading system.<br  />
+	**a.** To save time and reduce the costs of educator for OMR grading.<br  />
+	**b.** To reduce energy consumption of the educator for OMR grading.<br  />
+	**c.** To upgrade the existing grading system.<br  />
 <br  /><br  />
 
 **3.2 PROJECT RESULTS**<br  />
