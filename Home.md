@@ -17,6 +17,10 @@
 ## B. PLANNING THE PROJECT
 
 **Project Management Life-Cycle**
+<p align="center">
+	<img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/Gantt%20Chart%20Excel.png" alt="PMLC"/>
+</p>
+<br  />
 
 **Simple Work Breakdown Structure**
 <p align="center">
