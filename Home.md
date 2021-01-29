@@ -28,18 +28,20 @@
 </p>
 <br  />
 
-**Responsibility Assignment Matrices (RAM)** 
-<p align="center">
-        <img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png" alt="RAM"/>
-</p>
-<br  />
-
 **Risk Identification Chart**
 | Control Element  | What is likely to go wrong? | How and when will I know? | What will I do about it?|
 | --------  | ------------------- | --------------------- |-----------------|
 | Quality | Inadequate Quality: The system is inaccurate in reading student's answer sheets      | How: When the final result of student is incorrect.<br> When: During testing phase of the system                  |    Assign a member to finetune the code of the system.              |
 | Cost      | Inadequate Product: Insufficient OMR sheet for testing result and accuracy of system | How: Result of testing phase is not good enough<br> When: Testing phase will request for more OMR paper for more paper to further test the accuracy.            |      Buy more than enough OMR paper in case of emergency.            |
 | Time | Project not able to reach the milestone set as described in the Gantt Chart. | How: Member is unable to figure out certain solution at one stage which delays whole process <br> When: Encounter during Project Excecution phase and Monitoring phase.| Request suppport from other department to speed up the process in solving the problem |
+
+
+**Responsibility Assignment Matrices (RAM)** 
+<p align="center">
+        <img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png" alt="RAM"/>
+</p>
+<br  />
+
 
 
 | Member | Roles |
