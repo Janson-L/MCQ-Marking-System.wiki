@@ -74,11 +74,15 @@
 
 # **Section D: Executing the Project**
 ## Project Design and Coding
+**Flowchart:** <br />
 <p align="center">
 	<img src="https://user-images.githubusercontent.com/58871500/106289398-3471a400-6284-11eb-9e94-160edd3e935f.png" alt="Flowchart"/>
 </p>
+
+
 <br  />
 
+**Python Code:** <br />
 <p align="center">
 	<img src="https://user-images.githubusercontent.com/58871500/106289414-389dc180-6284-11eb-9c5b-d7a808008fee.png" alt="Code" 
        width="60%" height="55%"/>
