@@ -26,7 +26,7 @@
 
 **Responsibility Assignment Matrices (RAM)** 
 <p align="center">
-	<img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png" alt="RAM"/>
+        <img src="https://github.com/Janson-L/MCQ-Marking-System/blob/main/images/RAM.png" alt="RAM"/>
 </p>
 <br  />
 
@@ -75,8 +75,7 @@
 # **Section D: Executing the Project**
 ## Project Design and Coding
 <p align="center">
-	<img src="https://user-images.githubusercontent.com/58871500/106289398-3471a400-6284-11eb-9e94-160edd3e935f.png" alt="Flowchart" 
-       width="60%" height="55%"/>
+	<img src="https://user-images.githubusercontent.com/58871500/106289398-3471a400-6284-11eb-9e94-160edd3e935f.png" alt="Flowchart"/>
 </p>
 <br  />
 
